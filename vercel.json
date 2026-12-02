@@ -3,6 +3,10 @@
     {
       "source": "/",
       "destination": "/t%26c.html"
+    },
+    {
+      "source": "/delete-account",
+      "destination": "/delete-account.html"
     }
   ]
 }

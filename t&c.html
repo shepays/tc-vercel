@@ -690,7 +690,10 @@
         document.getElementById('current-year').textContent = new Date().getFullYear();
 
         // Display current URL
-        document.getElementById('current-url').textContent = window.location.href;
+        var currentUrlEl = document.getElementById('current-url');
+        if (currentUrlEl) {
+            currentUrlEl.textContent = window.location.href;
+        }
 
         // Smooth scrolling for anchor links
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
