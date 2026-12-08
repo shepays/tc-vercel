@@ -285,6 +285,43 @@
             }
         }
 
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+            font-size: 0.95rem;
+        }
+
+        .data-table th,
+        .data-table td {
+            border: 1px solid var(--border-color);
+            padding: 0.6rem 0.8rem;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        .data-table th {
+            background-color: var(--light-background);
+            color: var(--secondary-color);
+            font-weight: 600;
+        }
+
+        .data-table tr:nth-child(even) td {
+            background-color: var(--light-background);
+        }
+
+        .table-wrap {
+            overflow-x: auto;
+        }
+
+        .contact-block {
+            background-color: var(--light-background);
+            border-left: 4px solid var(--primary-color);
+            border-radius: 8px;
+            padding: 1rem 1.25rem;
+            margin-top: 1rem;
+        }
+
         /* Loading animation */
         .loading {
             opacity: 0;
@@ -305,374 +342,389 @@
     </header>
 
     <div class="container">
-        <div class="last-updated">Last Updated: January 2026</div>
-       
-        
+        <div class="last-updated">Last updated: 8 December 2026</div>
+
+
         <h1>TERMS AND CONDITIONS</h1>
 
         <div class="toc">
             <h2>📋 Table of Contents</h2>
             <ul>
-                <li><a href="https://tc-shepays.vercel.app#introduction">📖 Introduction</a></li>
-                <li><a href="https://tc-shepays.vercel.app#definitions">📚 Definitions</a></li>
-                <li><a href="https://tc-shepays.vercel.app#eligibility">I. Eligibility</a></li>
-                <li><a href="https://tc-shepays.vercel.app#services">II. Services</a>
+                <li><a href="#introduction">1. Introduction</a></li>
+                <li><a href="#definitions">2. Definitions</a></li>
+                <li><a href="#eligibility">3. Eligibility and your account</a></li>
+                <li><a href="#upi">4. UPI services</a>
                     <ul>
-                        <li><a href="https://tc-shepays.vercel.app#upi">🏦 UPI</a></li>
-                        <!-- Hide for now: <li><a href="https://tc-shepays.vercel.app#bill-payments">💳 Bill Payments</a></li> -->
-                        <!-- Hide for now: <li><a href="https://tc-shepays.vercel.app#digital-gold">🥇 Digital Gold</a></li> -->
-                        <li><a href="https://tc-shepays.vercel.app#insurance">🛡️ Insurance</a></li>
-                        <li><a href="https://tc-shepays.vercel.app#voucher">🎟️ Voucher</a></li>
-                        <!-- Hide for now: <li><a href="https://tc-shepays.vercel.app#loan">💰 Loan</a></li> -->
-                        <!-- Hide for now: <li><a href="https://tc-shepays.vercel.app#rewards">🎁 Rewards</a></li> -->
-                        <!-- Hide for now: <li><a href="https://tc-shepays.vercel.app#shelearns">📚 SheLearns</a></li> -->
+                        <li><a href="#upi-how">4.1 How UPI works on ShePays</a></li>
+                        <li><a href="#upi-keydefs">4.2 Key definitions</a></li>
+                        <li><a href="#upi-roles">4.3 Roles and Responsibilities of NPCI, PSP and TPAP</a></li>
+                        <li><a href="#upi-credit">4.4 RuPay credit cards and credit lines on UPI</a></li>
+                        <li><a href="#upi-lite">4.5 UPI Lite</a></li>
+                        <li><a href="#upi-autopay">4.6 UPI AutoPay and one-time mandates</a></li>
+                        <li><a href="#upi-failed">4.7 Failed transactions and UPI complaints</a></li>
                     </ul>
                 </li>
-                <li><a href="https://tc-shepays.vercel.app#links">III. Links to Other Platforms</a></li>
-                <li><a href="https://tc-shepays.vercel.app#termination">IV. Termination of Account</a></li>
-                <li><a href="https://tc-shepays.vercel.app#offers">V. Offers</a></li>
-                <li><a href="https://tc-shepays.vercel.app#fees">VI. Fees and Brokerage</a></li>
-                <li><a href="https://tc-shepays.vercel.app#force-majeure">VII. Force Majeure</a></li>
-                <li><a href="https://tc-shepays.vercel.app#privacy">VIII. Privacy</a></li>
-                <li><a href="https://tc-shepays.vercel.app#disclaimer">IX. Disclaimer</a></li>
-                <li><a href="https://tc-shepays.vercel.app#waiver">X. Waiver</a></li>
-                <li><a href="https://tc-shepays.vercel.app#dispute">XI. Dispute Redressal</a></li>
-                <li><a href="https://tc-shepays.vercel.app#severability">XII. Severability &amp; Agreement</a></li>
-                <li><a href="https://tc-shepays.vercel.app#intellectual-property">XIII. Intellectual Property</a></li>
-                <li><a href="https://tc-shepays.vercel.app#governing-law">XIV. Governing Law</a></li>
-                <li><a href="https://tc-shepays.vercel.app#indemnification">XV. Indemnification</a></li>
-                <li><a href="https://tc-shepays.vercel.app#warranty">XVI. Warranties &amp; Liability</a></li>
-                <li><a href="https://tc-shepays.vercel.app#service-provider">XVII. Service Provider Agreement</a></li>
-                <li><a href="https://tc-shepays.vercel.app#communication">XVIII. Communication Policy</a></li>
-                <li><a href="https://tc-shepays.vercel.app#acceptance">✅ Acceptance</a></li>
+                <li><a href="#sheprotects">5. SheProtects</a></li>
+                <li><a href="#sheshops">6. SheShops</a></li>
+                <li><a href="#rewards">7. Rewards</a></li>
+                <li><a href="#fees">8. Fees and charges</a></li>
+                <li><a href="#offers">9. Offers</a></li>
+                <li><a href="#acceptable-use">10. Acceptable use</a></li>
+                <li><a href="#termination">11. Suspension and termination</a></li>
+                <li><a href="#change-partner">12. Change of partner</a></li>
+                <li><a href="#third-party">13. Third-party services and links</a></li>
+                <li><a href="#ip">14. Intellectual property</a></li>
+                <li><a href="#liability">15. Disclaimers and limitation of liability</a></li>
+                <li><a href="#indemnity">16. Indemnity</a></li>
+                <li><a href="#force-majeure">17. Force majeure</a></li>
+                <li><a href="#communications">18. Communications</a></li>
+                <li><a href="#privacy">19. Privacy</a></li>
+                <li><a href="#changes">20. Changes to these Terms</a></li>
+                <li><a href="#governing-law">21. Governing law and jurisdiction</a></li>
+                <li><a href="#general">22. General</a></li>
+                <li><a href="#grievance">23. Grievance redressal</a></li>
+                <li><a href="#acceptance">24. Acceptance</a></li>
             </ul>
         </div>
 
         <div class="section" id="introduction">
-            <h2>📖 Introduction</h2>
-            <p>This document (hereinafter referred to as "Agreement") records the terms and conditions that apply to the access and use of the Website <span class="highlight">shepays.com</span> (hereinafter called as the Website) and the mobile Application (ShePays App) which is owned by ShePays Financial Services Limited (hereinafter referred to as "the company" or "ShePays" "we" or "our" or "us"), a company incorporated under the Companies Act, 2013 having CIN U67100HR2021PTC095899 and having its registered office at 68, Akashneem Marg, DLF Phase 2, Sector 25, Gurugram, Haryana 122002 (ShePays Website and mobile Application hereinafter together referred to as the "ShePays Platform".</p>
-
-            <p>These Terms and Conditions (hereinafter called as Terms) constitute a legally binding agreement between user or you (as defined below) and ShePays regarding your use of the ShePays Platform, the ShePays debit card, and other associated services. Please read these Terms carefully before accepting. By accepting the Terms you agree that you have read, understood, acknowledged and accepted these Terms a, Tariff of Schedule to access ShePays product and services.</p>
-
-            <p>ShePays reserves the right, at its discretion, to change, modify, add, or remove portions of these Terms at any time by posting the amended Terms. Please check these Terms periodically for changes. Your continued use of the ShePays Platform after the posting of changes constitutes your binding acceptance of such changes. In addition, when using any particular services, you may be subject to any posted guidelines or rules applicable to such services. All such guidelines or rules are hereby incorporated by reference into the Terms. If you do not agree with the Terms, please do not use the ShePays Platform.</p>
-
-            <p>For the purpose of this Terms, wherever the context so mentions "user" or "you" or "your" it shall mean any natural or legal person who has visited ShePays Platform and/or has agreed to or has enquired open an account and/or initiated the process of opening an account with ShePays.</p>
-
-            <p>In addition, when you use any Service (e.g. Savings account, Digital Gold, Investment, Insurance, Loans, any contest), you will also be subject to the terms, guidelines and conditions as applicable specifically to that Service T&amp;C's. If these Terms are inconsistent with such T&amp;C's, the T&amp;C's will control or prevail.</p>
+            <h2>📖 1. Introduction</h2>
+            <p>These Terms and Conditions ("Terms") govern your access to and use of the ShePays mobile application and the website <span class="highlight">shepays.com</span> (together, the "ShePays Platform") and the services offered on it.</p>
+            <p>The ShePays Platform is owned and operated by ShePays Financial Services Private Limited ("ShePays", "we", "us" or "our"), a company incorporated under the Companies Act, 2013, CIN U67100HR2021PTC095899.</p>
+            <p>Registered office: 68, Akashneem Marg, DLF Phase II, Gurugram, Haryana 122002</p>
+            <p>Corporate office: Sakshath, 8 KV Jairam Road, MCHS Layout, Jakkur, Bengaluru, Karnataka 560064</p>
+            <p>These Terms form a legally binding agreement between you and ShePays. Please read them carefully. By registering on or using the ShePays Platform, you confirm that you have read, understood and accepted these Terms and our Privacy Policy. If you do not agree, please do not use the ShePays Platform.</p>
+            <p>Some services carry additional terms from ShePays or from our partners, shown to you before you use that service. Those terms form part of these Terms. If they conflict with these Terms on that service, the service-specific terms prevail.</p>
+            <p>ShePays is not a bank, an insurer, an insurance intermediary or a lender. We provide a technology platform through which regulated and partner entities offer their services to you, as described in these Terms.</p>
         </div>
 
         <div class="section" id="definitions">
-            <h2>📚 DEFINITIONS</h2>
+            <h2>📚 2. Definitions</h2>
             <dl class="definition-list">
-                <dt>NBFC</dt>
-                <dd>means and includes any partner NBFC which ShePays has partnered with, towards offering any Services.</dd>
-
-                <dt>Branch</dt>
-                <dd>means the branch of any partner Bank/NBFC which is linked to the Savings/Credit Card/Loan Account.</dd>
-
-                <dt>Business Days</dt>
-                <dd>means days in which banks are open for business in Mumbai (India), New Delhi (India) and Bengaluru (India).</dd>
-
-                <dt>Debit Card</dt>
-                <dd>means a virtual debit card or a physical VISA/Mastercard/RuPay Debit Card issued on opening the Savings account and includes any replacement or renewed card issued by us and/or our Partner Bank to you at your request or otherwise.</dd>
-
+                <dt>Account</dt>
+                <dd>means your registered account on the ShePays Platform.</dd>
+                <dt>Issuing Bank</dt>
+                <dd>means the bank that maintains your bank account, issues your RuPay credit card, or provides your credit line, as the case may be.</dd>
+                <dt>NPCI</dt>
+                <dd>means the National Payments Corporation of India, which owns and operates UPI.</dd>
+                <dt>Partner</dt>
+                <dd>means a third party through which a service is provided to you on the ShePays Platform, including YES Bank, M-Swasth, Xoxoday and Unloq.</dd>
+                <dt>PSP Bank</dt>
+                <dd>means YES Bank Limited, the Payment Service Provider bank through which ShePays offers UPI.</dd>
                 <dt>RBI</dt>
                 <dd>means the Reserve Bank of India.</dd>
-
-                <dt>SEBI</dt>
-                <dd>means the Security and Exchange Board of India.</dd>
-
-                <dt>SERVICES</dt>
-                <dd>means and includes the following features in the mobile application and/or website as provided by ShePays, collectively referred to as the "Services":
-                    <ul>
-                        <li>UPI</li>
-                        <li>Online Savings Account</li>
-                        <!-- Hide for now: <li>Co-branded virtual/physical Debit Cards/Credit Cards</li> -->
-                        <!-- Hide for now: <li>Investments (Mutual Funds, Stocks, Digital Gold)</li> -->
-                        <!-- Hide for now: <li>Loans</li> -->
-                        <li>Offers and discounts</li>
-                        <li>Insurance Products/Services (as permitted by IRDA)</li>
-                        <li>E-commerce transaction</li>
-                        <!-- Hide for now: <li>ShePays Rewards</li> -->
-                        <li>Any other product/service offered by ShePays, as and when launched.</li>
-                    </ul>
-                </dd>
-		
-		<dt>Third Party Service Provider/Third Party</dt>
-                <dd>means and includes a bank, association, company, partnership or any such entity whose facilities are used by us to provide the Services to Users (defined below) throughout our Platform.</dd>
-
-                <dt>Personal Information</dt>
-                <dd>refers to the personal information provided by you to ShePays.</dd>
-
-                <dt>Transaction or Payment Transactions</dt>
-                <dd>means (a) a payment request sent by you for sending or receiving payments; or (b) payment instruction sent by you for a debit in his or her account; (c) fixed deposit, (d) recurring deposit, (e) buying mutual funds, (f) checking account balance, etc.</dd>
-
-                <dt>Payment System Providers</dt>
-                <dd>means the banks and other financial institutions (as defined in the Payments and Settlement Systems Act, 2007) with whom the Company has agreed to facilitate Payment Transactions.</dd>
-
-                <dt>User</dt>
-                <dd>means any person ("You") who signs up on the Company's app using the ShePays Platform, also applies to those who transact or avail our Services through the Platform.</dd>
-
+                <dt>Services</dt>
+                <dd>means UPI payments, SheProtects, SheShops, rewards and any other service we offer on the ShePays Platform from time to time.</dd>
+                <dt>TPAP</dt>
+                <dd>means Third Party Application Provider, an entity approved by NPCI to provide a UPI app to customers through a PSP Bank.</dd>
                 <dt>UPI</dt>
-                <dd>means the Unified Payments Interface operated by the National Payments Corporation of India (NPCI).</dd>
-		
-		<dt>Know Your Customer ("KYC")</dt>
-                <dd>means the various laws and regulations issued by the RBI from time-to-time. To fulfil such KYC requirements, ShePays procures personal identification details from You before any Services can be delivered.</dd>
+                <dd>means the Unified Payments Interface owned and operated by NPCI.</dd>
+                <dt>UPI PIN</dt>
+                <dd>means the personal identification number you set with your bank to authorise UPI transactions.</dd>
+                <dt>User or you</dt>
+                <dd>means any individual who registers on or uses the ShePays Platform.</dd>
+            </dl>
+        </div>
 
-                <dt>IRDA</dt>
-                <dd>means the Insurance Regulatory and Development Authority.</dd>
-
-                <dt>Suspected Activity</dt>
-                <dd>shall mean any act of commission or omission committed by You:
-		<ul>
-                        <li>That raises the suspicion that such act intends to commit fraud, forgery, cheating, criminal breach of trust or any other offence against ShePays or any other person or ShePays associates;</li>
-                        <li>That raises suspicion that such act intends to violate any applicable law;</li>
-                        <li>That raises suspicion that it intends to adversely affect the interests of ShePays.</li>
-                    </ul>
-                </dd>
-        </dl></div>
-
-	
         <div class="section" id="eligibility">
-        	<h2>I. Eligibility</h2>
-		<p>By accessing the ShePays Platform, you agree to be bound by these Terms.</p>
-		<ul>
-                        <li>You are a resident of India.</li>
-                        <li>Above 18 (Eighteen) years of age.</li>
-                        <li>Have the capacity to enter legally binding contract as specified under the Indian Contract Act, 1872, while availing the Services offered by the Company.</li>
-			<li>You are not barred or otherwise legally prohibited from accessing or using the Services under the laws of India or any applicable law.</li>
-                    </ul>
-		<p>If you allow anyone to use your account, including individuals under 18 years of age, you will still be responsible for ensuring that such individuals comply with these Terms. You will be responsible for all actions these individuals take in and/or through your account. You also acknowledge that ShePays does not have the responsibility of ensuring that you meet the aforesaid eligibility requirements</p>
-	</div>
+            <h2>3. Eligibility and your account</h2>
+            <p>To use the ShePays Platform, you must:</p>
+            <ul>
+                <li>be a resident of India;</li>
+                <li>be at least 18 years old and competent to contract under the Indian Contract Act, 1872;</li>
+                <li>hold a bank account with a bank that participates in UPI, and use a mobile number registered with that bank; and</li>
+                <li>not be barred from using the Services under any applicable law.</li>
+            </ul>
+            <p>Your Account is personal to you. You must not share your Account, device, UPI PIN, OTP or app passcode with anyone, and you must not let anyone else use your Account. You are responsible for all activity on your Account done with your credentials.</p>
+            <p>You must give us accurate and complete information and keep it up to date. Inform us immediately through the app or at <span class="highlight">cs@shepays.com</span> if your phone is lost or stolen, your SIM is changed, or you suspect unauthorised use of your Account.</p>
+            <p>ShePays will never ask for your UPI PIN, OTP, card details or passwords by call, SMS, email or social media. Do not share them with anyone claiming to be from ShePays.</p>
+        </div>
 
+        <div class="section" id="upi">
+            <h2>🏦 4. UPI services</h2>
 
-	<div class="section" id="services">
-		<h2>II. Services</h2>
-        	<!-- Hide for now:
-        	<h3 id="bill-payments">💳 Bill Payments</h3>
-		<p>ShePays facilitates bill payment services that allows you to view your bills or eligible plans and make payments to billers through the ShePays. ShePays has contractual arrangements with third party aggregators. Such aggregators have tie-ups with billing merchants and therefore to avail the ShePays bill payment services, you may be required to provide us with your bill account information for Billers with whom You would like to make payments (this may include the customer ID etc.) and any other information necessary for us to access your account and bill/plan details with such Billers. You further understand that Third Party only facilitates bill presentment and bill payment and is either (i) an agent, in accordance with applicable laws, where the Biller is registered with NPCI for BBPS; or (ii) a bill payment facilitator.</p>
-		-->
+            <h3 id="upi-how">4.1 How UPI works on ShePays</h3>
+            <p>ShePays is a Third Party Application Provider (TPAP) approved by NPCI and offers UPI in partnership with YES Bank Limited as the PSP Bank. Your UPI ID is created on the @spyes handle. Through the ShePays app you can:</p>
+            <ul>
+                <li>link your bank accounts and send and receive money, pay merchants, and scan and pay using UPI QR codes;</li>
+                <li>link a UPI Number, so others can pay you without seeing your UPI ID (UPI Mapper);</li>
+                <li>use UPI Lite for small-value payments (section 4.5);</li>
+                <li>set up recurring and one-time mandates through UPI AutoPay (section 4.6);</li>
+                <li>use UPI 2.0 features, such as linking an overdraft account, signed QR and intent payments, and viewing invoices before you pay; and</li>
+                <li>link a RuPay credit card or a credit line on UPI (section 4.4).</li>
+            </ul>
+            <p>To register, we verify your mobile number by sending an SMS from the SIM in your device (device binding). If you change your SIM or device, or reinstall the app, you must register again before you can transact. Your UPI PIN is set and verified by your bank; ShePays never sees or stores it. You can set or reset your UPI PIN using your debit card details or, where your bank supports it, Aadhaar OTP. With Aadhaar OTP, you enter the first six digits of your Aadhaar number and an OTP, which are verified by your bank through UIDAI; ShePays does not store your Aadhaar number. Transaction limits are set by NPCI and your bank. UPI is offered subject to the rules and guidelines of NPCI and RBI and the terms of YES Bank and your bank.</p>
 
-		<!-- Hide for now:
-		<h3 id="digital-gold">🥇 Digital Gold</h3>
-		<p>ShePays has entered into contractual arrangements with a Third-Party Digital Gold India Private Limited (DGIPL) under its brand name "SAFEGOLD" for the purchase of gold to the users/customers while using the ShePays Platform.</p>
-		<ul>
-			<li><b>"Customer"</b> shall mean any person, who as the counterparty transacts using the Platform for buying Precious Metal, taking delivery of Precious Metal and/or selling back the Precious Metal to DGIPL or any other buyer as outlined in these Terms.</li>
-			<li><b>"Precious Metal"</b> means physical gold, silver and/or other precious metals in bullion form (as the case may be), with purity as displayed on the Platform or on a Partner Platform, in a manner deemed fit by Partner.</li> 
-			<li><b>"Platform"</b> shall mean, and include, the mobile application and website by the name and style of  "www.safegold.com" , that the Customer accesses for the transactions, including all contents, services and technology offered through the Platform.</li> 
-			<li><b>"Partner"</b> shall mean any entity facilitating collection of payment for Precious Metal products or any other products and services offered by Digital Gold India Private Limited (DGIPL).</li>
-		</ul>
-		<p>The Platform acts as a technology platform and is only providing the Services provided on the Platform. Platform has no control of the information, gold accumulation plan, quality, safety, storage, morality or legality of any aspect, truth or accuracy of the listed Digital Gold using the Platform. Platform in any way does not guarantee that you/ Customer will actually complete a transaction and is also not responsible for unsatisfactory or delayed performance of service/damage/delays offered by Partner. Transfer of legal ownership is between a Customer and Partner as per the Terms and Conditions of the Partner and is not managed by the us.</p>  
-		<p>The Platform does not accept any liability of any errors, whether on behalf of itself or the Third-Party. All commercial /contractual terms such as price of the Digital Gold, quality, dispatch, delivery, warranties, applicable taxes, etc., are bipartite contracts between the Customer(s) and Partner. The ShePays Platform's role is limited to provide technology platform to the Customers to avail the Services and address the queries related to the Service.</p>
-		<p>The terms and conditions and privacy policy applicable to opening an account for the purchase of Digital Gold with Digital Gold India Private. Limited can be found here:</p>  
-		<ul>
-			<li>Terms and Conditions of Safegold: <a href="https://www.safegold.com/terms-of-use" target="_blank" rel="noopener noreferrer">https://www.safegold.com/terms-of-use</a></li>
-			<li>Privacy Policy of Safegold: <a href="https://www.safegold.com/privacy-policy" target="_blank" rel="noopener noreferrer">https://www.safegold.com/privacy-policy</a></li>
-		</ul>
-		<p>The Platform may contain links to third party website that are not operated by us. We have no control over and assume no responsibility for the content, privacy policies or practices of any third-party sites or services.</p>
-		-->
+            <h3 id="upi-keydefs">4.2 Key definitions</h3>
+            <p><b>What is NPCI?</b> NPCI is an authorized payment system operator by RBI. NPCI owns and operates UPI payment system.</p>
+            <p><b>What is PSP bank?</b> PSP is the banking company authorized to act as a Payment Service Provider (PSP) under the UPI framework. PSP engages the TPAP to provide UPI services to the end-user customers.</p>
+            <p><b>What is TPAPs?</b> Third Party Application Provider (TPAP) is an entity that provides the UPI compliant app(s) to the end-user customers to facilitate UPI based payment transactions.</p>
+            <p><b>What is Customer's Bank?</b> The Bank where the end-user customer maintains his/her account that has been linked for the purpose of debiting/crediting the payment transactions made through UPI.</p>
+            <p><b>Who is End User Customer?</b> The end-user customer is the individual who uses UPI payment facility to send and receive payments.</p>
 
-		<!-- Hide for now:
-        	<h3 id="loan">💰 Loans</h3>
-		<p>ShePays provides a technology platform for display of Loan Facility offers from Credit Institutions to you. You understand and agree that the terms of such Loan Facility shall be governed by the loan agreements executed between you and the credit institution. ShePays is not a party to such loan agreements and its role in such transactions shall be limited to that of an intermediary technology platform.</p>
+            <h3 id="upi-roles">4.3 Roles and Responsibilities of NPCI, PSP and TPAP in UPI</h3>
+            <p><b>Roles &amp; Responsibilities of NPCI</b></p>
+            <ul>
+                <li>NPCI owns and operates the Unified Payments Interface (UPI) platform</li>
+                <li>NPCI prescribes rules, regulations, guidelines, and the respective roles, responsibilities and liabilities of the participants, with respect to UPI. This also includes transaction processing and settlement, dispute management and clearing cut-offs for settlement</li>
+                <li>NPCI approves the participation of Issuer Banks, PSP Banks, Third Party Application Providers (TPAP) and Prepaid Payment Instrument issuers (PPIs) in UPI</li>
+                <li>NPCI provides a safe, secure and efficient UPI system and network</li>
+                <li>NPCI provides online transaction routing, processing and settlement services to members participating in UPI</li>
+                <li>NPCI can, either directly or through a third party, conduct audit on UPI participants and call for data, information and records, in relation to their participation in UPI</li>
+                <li>NPCI provides the banks participating in UPI access to system where they can download reports, raise chargebacks, update the status of UPI transactions etc.</li>
+            </ul>
+            <p><b>Roles &amp; responsibilities of PSP Bank</b></p>
+            <ul>
+                <li>PSP Bank is a member of UPI and connects to the UPI platform for availing UPI payment facility and providing the same to the TPAP which in turn enables the end-user customers / merchants to make and accept UPI payments</li>
+                <li>PSP Bank, either through its own app or TPAP's app, on-boards and registers the end-user customers on UPI and links their bank accounts to their respective UPI ID.</li>
+                <li>PSP Bank is responsible for authentication of the end-user customer at the time of registration of such customer, either through its own app or TPAP's app</li>
+                <li>PSP Bank engages and on-boards the TPAPs to make the TPAP's UPI app available to the end-user customers</li>
+                <li>PSP Bank has to ensure that TPAP and its systems are adequately secure to function on UPI platform</li>
+                <li>PSP Bank is responsible to ensure that UPI app and systems of TPAP are audited to safeguard security and integrity of the data and information of the end-user customer including UPI transaction data as well as UPI app security</li>
+                <li>PSP Bank has to store all the payments data including UPI Transaction Data collected for the purpose of facilitating UPI transactions, only in India</li>
+                <li>PSP Bank is responsible to give all UPI customers an option to choose any bank account from the list of Banks available on UPI platform for linking with the customer's UPI ID.</li>
+                <li>PSP Bank is responsible to put in place a grievance redressal mechanism for resolving complaints and disputes raised by the end-user customer</li>
+            </ul>
+            <p><b>Roles &amp; responsibilities of TPAP</b></p>
+            <ul>
+                <li>TPAP is a service provider and participates in UPI through PSP Bank</li>
+                <li>TPAP is responsible to comply with all the requirements prescribed by PSP Bank and NPCI in relation to TPAP's participation in UPI</li>
+                <li>TPAP is responsible to ensure that its systems are adequately secure to function on the UPI platform</li>
+                <li>TPAP is responsible to comply with all applicable laws, rules, regulations and guidelines etc. prescribed by any statutory or regulatory authority in relation to UPI and TPAP's participation on the UPI platform including all circulars and guidelines issued by NPCI in this regard</li>
+                <li>TPAP has to store all the payments data including UPI Transaction Data collected by TPAP for the purpose of facilitating UPI transactions, only in India</li>
+                <li>TPAP is responsible to facilitate RBI, NPCI and other agencies nominated by RBI/ NPCI, to access the data, information, systems of TPAP related to UPI and carry out audits of TPAP, as and when required by RBI and NPCI</li>
+                <li>TPAP shall facilitate the end-user customer with an option to raise grievance through the TPAP's grievance redressal facility made available through TPAP's UPI app or website and such other channels as may be deemed appropriate by the TPAP like email, messaging platform, IVR etc.</li>
+            </ul>
+            <p>For the ShePays app, the PSP Bank is YES Bank Limited and the TPAP is ShePays Financial Services Private Limited.</p>
 
-        	<h3 id="rewards">🎁 Rewards</h3>
-		<p>ShePays offers its users rewards in various forms for their regular and continuous use of the ShePays App. ShePays may from time to time may provide incentives/rewards in the form a scratch cards ShePays digital currency/rewards to users.</p>
+            <h3 id="upi-credit">4.4 RuPay credit cards and credit lines on UPI</h3>
+            <p>You may link a RuPay credit card, or a pre-sanctioned credit line, issued to you by a bank to your UPI ID on ShePays. The Issuing Bank alone decides your eligibility, credit limit, interest, fees, billing and repayment under its own agreement with you. ShePays does not lend money, sanction credit or decide limits.</p>
+            <ul>
+                <li><b>Use:</b> these can be used only for the transaction types that NPCI and your Issuing Bank permit. RuPay credit cards on UPI cannot be used for person-to-person transfers or cash withdrawal.</li>
+                <li><b>EMI:</b> where your Issuing Bank offers it, you may convert an eligible payment into EMIs. The EMI tenure, interest and charges are set and shown by your Issuing Bank.</li>
+                <li><b>AutoPay:</b> you may set up UPI AutoPay mandates on your credit card or credit line, as described in section 4.6.</li>
+                <li><b>Bill payment:</b> you may pay your credit card bill through UPI on ShePays. The payment is credited by your Issuing Bank according to its timelines.</li>
+                <li><b>Convenience fee:</b> some merchants may charge a convenience fee for credit card payments on UPI. Any such fee is shown before you enter your UPI PIN.</li>
+            </ul>
+            <p>Questions or disputes about your bill, EMI, interest or charges should be raised with your Issuing Bank.</p>
 
-		<h3 id="shelearns">📚 She Learns</h3>
-		<p>ShePays in association with The Fin Lin Project, provides its users a platform to make finance and fintech simple and accessible to everyone. We believe that a strong foundation of financial literacy can support various life goals, such as saving for education or retirement, to create a budget, investing techniques, track personal spending etc. Financial literacy can be obtained through reading books, listening to podcasts or subscribing to financial content or talking to a finance professional. A user can speak with experts available on The Fin Lin Project.</p>
-		-->
+            <h3 id="upi-lite">4.5 UPI Lite</h3>
+            <ul>
+                <li>UPI Lite lets you add money from your bank account to a UPI Lite balance in the ShePays app and make small payments without entering your UPI PIN each time. Per-payment and balance limits are set by RBI and NPCI and shown in the app.</li>
+                <li>The UPI Lite balance is held by your bank and tied to your device. It earns no interest.</li>
+                <li>Payments from UPI Lite do not need your UPI PIN, so protect your phone with a screen lock and the ShePays app lock. Anyone with access to your unlocked phone and app may be able to use your UPI Lite balance.</li>
+                <li>You can move your UPI Lite balance back to your bank account at any time. If you disable UPI Lite, deregister from UPI, or change your device, any remaining balance is returned to your bank account.</li>
+                <li>Your bank's statement shows money added to UPI Lite; individual UPI Lite payments are shown in the ShePays app.</li>
+            </ul>
 
-		<h3 id="upi">🏦 UPI</h3>
-		<h4>Key Definitions</h4>
-		<h4>What is NPCI?</h4>
-		<p>NPCI is an authorized payment system operator by RBI. NPCI owns and operates UPI payment system.</p>
+            <h3 id="upi-autopay">4.6 UPI AutoPay and one-time mandates</h3>
+            <ul>
+                <li>You can authorise a merchant to collect recurring payments (UPI AutoPay) or a single future payment (one-time mandate) from your bank account, credit card or credit line.</li>
+                <li>You set up a mandate by approving it with your UPI PIN. Payments within the limits set by NPCI may then be debited without your PIN.</li>
+                <li>For recurring payments, you will receive a notification at least 24 hours before each debit.</li>
+                <li>You can view, pause, change or cancel any mandate in the ShePays app. A payment already notified may still be debited if you cancel very close to the due date.</li>
+                <li>The merchant is responsible for the goods or services you pay for. Disputes about the amount or service should first be raised with the merchant, and can also be raised in the app.</li>
+            </ul>
 
-		<h4>What is PSP bank?</h4>
-		<p>PSP is the banking company authorized to act as a Payment Service Provider (PSP) under the UPI framework. PSP engages the TPAP to provide UPI services to the end-user customers.</p>
+            <h3 id="upi-failed">4.7 Failed transactions and UPI complaints</h3>
+            <p>If your account is debited but the payment fails or does not reach the recipient, the amount is reversed in line with RBI's turnaround times for failed transactions, and compensation applies where RBI rules provide for it.</p>
+            <p><b>Dispute Redressal Mechanism</b></p>
+            <ul>
+                <li>Every end-user customer can raise a complaint with respect to a UPI transaction, on the PSP app / TPAP app.</li>
+                <li>End-user customer can select the relevant UPI transaction and raise a complaint in relation thereto</li>
+                <li>A complaint shall be first raised with the relevant TPAP in respect to all UPI related grievances / complaints of the end-user customers on-boarded by the PSP Bank / TPAP (if the UPI transaction is made through TPAP app). In case the complaint / grievance remains unresolved, the next level for escalation will be the PSP Bank, followed by the bank (where the end-user customer maintains its account) and NPCI, in the same order. After exercising these options, the end-user customer can approach the Banking Ombudsman and / or the Ombudsman for Digital Complaints, as the case may be.</li>
+                <li>The complaint can be raised for both the types of transactions i.e. fund transfer and merchant transactions</li>
+                <li>The end-user customer shall be kept communicated by the PSP / TPAP by means of updating the status of such end-user customer's complaint on the relevant app itself</li>
+            </ul>
+            <p>On ShePays, select the transaction and tap Help to raise a complaint. Complaints are processed through NPCI's Unified Dispute and Issue Resolution (UDIR) system, and their status is updated in the app. The Banking Ombudsman and the Ombudsman for Digital Complaints are now part of the Reserve Bank – Integrated Ombudsman Scheme, 2021, where complaints can be filed by calling 14448 or at cms.rbi.org.in.</p>
+        </div>
 
-		<h4>What is TPAPs?</h4>
-		<p>Third Party Application Provider (TPAP) is an entity that provides the UPI compliant app(s) to the end-user customers to facilitate UPI based payment transactions.</p>
+        <div class="section" id="sheprotects">
+            <h2>🛡️ 5. SheProtects</h2>
+            <p>SheProtects gives you access to wellness, telemedicine, hospital cash (hospicash) and combined health plans that are designed, administered and provided by M-Swasth Solutions Private Limited ("M-Swasth"), Vatika Business Park, 6th Floor, Tower A, Sector 49, Sohna Road, Gurugram, Haryana 122011.</p>
+            <p><b>ShePays's role.</b> ShePays provides the technology interface and UPI payment checkout through which you take up M-Swasth's plans. ShePays is not an insurer, corporate agent, insurance broker or web aggregator, and does not solicit, underwrite or sell insurance, issue policies or certificates, provide medical services or settle claims.</p>
+            <p><b>Plan terms.</b> Each plan's benefits, exclusions, waiting periods, validity and price are set by M-Swasth and shown in the plan document before you pay. M-Swasth's terms, and any certificate of insurance issued to you, govern your plan.</p>
+            <p><b>Insurance benefits.</b> Where a plan includes an insurance benefit such as hospital cash, the cover is provided by the IRDAI-licensed insurer named in your plan document or certificate of insurance, and claims are decided by that insurer under its policy terms.</p>
+            <p><b>Telemedicine.</b> Consultations are provided by registered medical practitioners engaged by M-Swasth, in line with the Telemedicine Practice Guidelines, 2020. They are not for medical emergencies. ShePays does not give medical advice and is not responsible for any consultation or its outcome.</p>
+            <p><b>Cancellation.</b> You may cancel a plan within the cancellation or free-look period stated in the plan document, subject to M-Swasth's and the insurer's terms.</p>
+            <p><b>Claims and servicing.</b> Raise claims and plan queries with M-Swasth or the insurer using the details in your plan document, or contact ShePays and we will help you reach them.</p>
+            <p><b>Family cover.</b> You can take SheProtects plans for yourself and for the family members the plan covers, including your children. You must be 18 or above to buy a plan. When you add a family member, you confirm that you may share their details: for an adult, that they have agreed; for a child under 18, that you are their parent or lawful guardian and give your consent in the app to their data being processed for the plan.</p>
+        </div>
 
-		<h4>What is Customer's Bank?</h4>
-		<p>The Bank where the end-user customer maintains his/her account that has been linked for the purpose of debiting/crediting the payment transactions made through UPI.</p>
+        <div class="section" id="sheshops">
+            <h2>🎟️ 6. SheShops</h2>
+            <h3>6.1 Gift cards and vouchers</h3>
+            <ul>
+                <li>SheShops lets you buy gift cards and vouchers of third-party brands. They are supplied by Nreach Online Services Private Limited ("Xoxoday") and issued by the respective brand.</li>
+                <li>ShePays facilitates the purchase and delivers the code to you in the app. The brand's terms, including validity, where the card can be used, and whether partial use is allowed, apply and are shown before you pay.</li>
+                <li>The price shown before payment is the final price, inclusive of applicable taxes.</li>
+                <li>Keep your codes confidential. Anyone with a code can use it, and we cannot replace a code that has been used by someone else.</li>
+                <li>Gift cards and vouchers cannot be redeemed for cash, resold, or used for any unlawful purpose.</li>
+                <li>Any issue with goods or services bought from a brand using a gift card is between you and that brand.</li>
+            </ul>
+            <h3>6.2 Cancellation and refund policy</h3>
+            <p>Once a valid code has been delivered, the purchase cannot be cancelled, refunded or exchanged. Codes that expire unused are not refunded. In the cases below, we will put things right:</p>
+            <div class="table-wrap">
+                <table class="data-table">
+                    <thead>
+                        <tr><th>What happened</th><th>What we do</th><th>Timeline</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Your UPI payment failed, or your account was debited but the payment was not confirmed</td><td>No order is placed. Your bank reverses the amount under UPI rules</td><td>As per RBI timelines for failed UPI transactions</td></tr>
+                        <tr><td>Your payment succeeded but the gift card could not be issued</td><td>We refund the full amount to your original payment source</td><td>Within 48 hours</td></tr>
+                        <tr><td>Your order is still processing after 30 minutes</td><td>We either deliver the code or refund the full amount</td><td>Within 48 hours</td></tr>
+                        <tr><td>The code does not work, was already used before delivery, or is rejected by the brand</td><td>Report it from the order in the app within 7 days of purchase (or before expiry, if sooner). We check with Xoxoday and replace the code or refund you</td><td>Within 48 hours of the fault being confirmed</td></tr>
+                        <tr><td>You were charged more than the price shown</td><td>We refund the difference</td><td>Within 48 hours</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p>Refunds are made only to the original payment source. The refund reference (UTR) is shown in the app. We may hold an order for verification if we suspect fraud or misuse, and will deliver the code or refund you once the check is complete.</p>
+        </div>
 
-		<h4>Who is End User Customer?</h4>
-		<p>The end-user customer is the individual who uses UPI payment facility to send and receive payments.</p>
-
-		<h4>Roles and Responsibilities of NPCI, PSP and TPAP in UPI</h4>
-		<h4>Roles &amp; Responsibilities of NPCI</h4>
-		<ol>
-			<li>NPCI owns and operates the Unified Payments Interface (UPI) platform.</li>
-			<li>NPCI prescribes rules, regulations, guidelines, and the respective roles, responsibilities and liabilities of the participants with respect to UPI. This also includes transaction processing and settlement, dispute management and clearing cut-offs for settlement.</li>
-			<li>NPCI approves the participation of Issuer Banks, PSP Banks, Third Party Application Providers (TPAP) and Prepaid Payment Instrument issuers (PPIs) in UPI.</li>
-			<li>NPCI provides a safe, secure and efficient UPI system and network.</li>
-			<li>NPCI provides online transaction routing, processing and settlement services to members participating in UPI.</li>
-			<li>NPCI can, either directly or through a third party, conduct audit on UPI participants and call for data, information and records in relation to their participation in UPI.</li>
-			<li>NPCI provides the banks participating in UPI access to systems where they can download reports, raise chargebacks, update the status of UPI transactions, etc.</li>
-		</ol>
-
-		<h4>Roles &amp; responsibilities of PSP Bank</h4>
-		<ol>
-			<li>PSP Bank is a member of UPI and connects to the UPI platform for availing UPI payment facility and providing the same to the TPAP, which in turn enables the end-user customers / merchants to make and accept UPI payments.</li>
-			<li>PSP Bank, either through its own app or TPAP's app, on-boards and registers the end-user customers on UPI and links their bank accounts to their respective UPI ID.</li>
-			<li>PSP Bank is responsible for authentication of the end-user customer at the time of registration of such customer, either through its own app or TPAP's app.</li>
-			<li>PSP Bank engages and on-boards the TPAPs to make the TPAP's UPI app available to the end-user customers.</li>
-			<li>PSP Bank has to ensure that TPAP and its systems are adequately secure to function on the UPI platform.</li>
-			<li>PSP Bank is responsible to ensure that UPI app and systems of TPAP are audited to safeguard security and integrity of the data and information of the end-user customer including UPI transaction data as well as UPI app security.</li>
-			<li>PSP Bank has to store all the payments data including UPI Transaction Data collected for the purpose of facilitating UPI transactions, only in India.</li>
-			<li>PSP Bank is responsible to give all UPI customers an option to choose any bank account from the list of Banks available on UPI platform for linking with the customer's UPI ID.</li>
-			<li>PSP Bank is responsible to put in place a grievance redressal mechanism for resolving complaints and disputes raised by the end-user customer.</li>
-		</ol>
-
-		<h4>Roles &amp; responsibilities of TPAP</h4>
-		<ol>
-			<li>TPAP is a service provider and participates in UPI through PSP Bank.</li>
-			<li>TPAP is responsible to comply with all the requirements prescribed by PSP Bank and NPCI in relation to TPAP's participation in UPI.</li>
-			<li>TPAP is responsible to ensure that its systems are adequately secure to function on the UPI platform.</li>
-			<li>TPAP is responsible to comply with all applicable laws, rules, regulations and guidelines etc. prescribed by any statutory or regulatory authority in relation to UPI and TPAP's participation on the UPI platform including all circulars and guidelines issued by NPCI in this regard.</li>
-			<li>TPAP has to store all the payments data including UPI Transaction Data collected by TPAP for the purpose of facilitating UPI transactions, only in India.</li>
-			<li>TPAP is responsible to facilitate RBI, NPCI and other agencies nominated by RBI / NPCI, to access the data, information, systems of TPAP related to UPI and carry out audits of TPAP, as and when required by RBI and NPCI.</li>
-			<li>TPAP shall facilitate the end-user customer with an option to raise grievance through the TPAP's grievance redressal facility made available through TPAP's UPI app or website and such other channels as may be deemed appropriate by the TPAP like email, messaging platform, IVR etc.</li>
-		</ol>
-
-		<h4>Dispute Redressal Mechanism</h4>
-		<ol>
-			<li>Every end-user customer can raise a complaint with respect to a UPI transaction, on the PSP app / TPAP app.</li>
-			<li>End-user customer can select the relevant UPI transaction and raise a complaint in relation thereto.</li>
-			<li>A complaint shall be first raised with the relevant TPAP in respect to all UPI related grievances / complaints of the end-user customers on-boarded by the PSP Bank / TPAP (if the UPI transaction is made through TPAP app). In case the complaint / grievance remains unresolved, the next level for escalation will be the PSP Bank, followed by the bank (where the end-user customer maintains its account) and NPCI, in the same order. After exercising these options, the end-user customer can approach the Banking Ombudsman and / or the Ombudsman for Digital Complaints, as the case may be.</li>
-			<li>The complaint can be raised for both the types of transactions i.e. fund transfer and merchant transactions.</li>
-			<li>The end-user customer shall be kept communicated by the PSP / TPAP by means of updating the status of such end-user customer's complaint on the relevant app itself.</li>
-		</ol>
-
-		<h3 id="insurance">🛡️ Insurance</h3>
-		<p>ShePays in affiliation with Third Party provides its user the Insurance facilities. ShePays has solutions to cater to your various needs. Enjoy freedom from financial worries by purchasing the insurance plan most suited to your requirements.</p>
-		<ol>
-			<!-- Hide for now:
-			<li><b><u>General Insurance</u></b>:- With the right general insurance policy, you won't need to worry about damage to your home, vehicle or expensive gadgets on account of natural calamities or accidents. Similarly, with the right travel policy medical emergencies while travelling will no longer be a concern. Buy the right policy online in an end-to-end paperless manner. Get instant protection for your possessions. ShePays in partnership with Third Party offers a range of comprehensive home, motor, and travel insurance plans to suit your needs.</li>
-			-->
-			<li><b><u>Health Insurance</u></b>:- Stay financially prepared for medical emergencies with our health insurance plans.</li>
-		</ol>
-
-		<h3 id="voucher">🎟️ Voucher</h3>
-		<p>ShePays enables users to purchase digital vouchers, gift cards and e-gift instruments issued by third-party brands and partners through the ShePays Platform. Each voucher is subject to the issuing brand's or partner's own terms and conditions, including validity period, usage restrictions, redemption process and cancellation/refund policy. Vouchers, once purchased, are generally non-refundable and non-transferable unless otherwise specified by the issuing brand. ShePays' role is limited to facilitating the purchase and delivery of such vouchers and it shall not be liable for the honouring, redemption, expiry or any dispute relating to a voucher, which remains the sole responsibility of the issuing brand or partner. The user is advised to review the applicable voucher terms before completing any purchase.</p>
-
-	</div>
-	
-        <div class="section" id="links">
-            <h2>III. Links to Other Platforms</h2>
-            <p>Links to Third-Party content or platforms may appear on ShePays Platform from time to time. We completely deny all sorts of obligations and liabilities with respect to the content or product/services on any such Platforms accessible via any link(s) on ShePays Platform. All content on Third-Party Platforms is outside of our control, and we do not represent or warrant that such content is related to us or ShePays Platform, or is suitable or appropriate for use or viewing.</p>
-            <p>Any Third-Party platform accessible via a link on ShePays Platform may collect and process your information. We are not responsible for any data-processing activities carried out by any Third-Party platform which is linked to/from ShePays Platform, and we disclaim any and all liability in respect of the same. You should check the privacy policy of any such Third Party to establish how they may use your information before you decide to use their platform and its features.</p>
-	</div>
-
-        <div class="section" id="termination">
-            <h2>IV. Termination of Accounts and Violation of Terms</h2>
-            <p>ShePays may delist you or block your future access to the Platform or suspend or terminate your account if we believe, in its sole and absolute discretion that you have infringed, breached, violated, abused, or unethically manipulated or exploited any term of these Terms or anyway otherwise acted unethically. Notwithstanding anything in this clause, these Terms will survive indefinitely unless and until we choose to terminate them. If you or ShePays terminate your use of the Platform, we may delete any content or other materials relating to you and we shall have no liability to you or any Third Party for doing so. However, your transactions details may be preserved by us for purposes of tax or regulatory compliance.</p>
-	</div>
-
-        <div class="section" id="offers">
-            <h2>V. Offers</h2>
-            <p>ShePays may invite you to participate in any offer from time to time. You agree that participating in such an offer is subject to your agreement to the respective offer and terms. You also understand that the offers might be provided by third parties on ShePays Platform and you may require to agree to respective terms and conditions of third parties. You further agree that offers provided to any user may vary from user to user.</p>
-	    <p>ShePays reserves the right to disqualify you from any offer in case you do not meet the eligibility criteria for such an offer or any other reasons thereof including but not limited to misuse of offer, misrepresentation, fraud or suspicious transactions/activities, including but not limited to PMLA directives or any at our sole discretion without further notice.</p>
-	</div>
+        <div class="section" id="rewards">
+            <h2>🎁 7. Rewards</h2>
+            <ul>
+                <li>You may receive rewards, such as vouchers or scratch cards, for eligible transactions on the ShePays Platform. Rewards are fulfilled by our rewards partner, Catagrowth Technologies Private Limited ("Unloq").</li>
+                <li>Which transactions are eligible, and the type and value of rewards, are shown in the app and may change at any time.</li>
+                <li>Rewards have no cash value. They cannot be transferred, sold or exchanged for cash.</li>
+                <li>Rewards expire on the date shown. Expired rewards cannot be reissued.</li>
+                <li>When you redeem a voucher, the brand's terms apply. Issues with a redeemed voucher should be raised with us and we will take them up with Unloq.</li>
+                <li>We may withhold, cancel or reverse rewards obtained through misuse, fraud, multiple accounts or transactions that are reversed or refunded.</li>
+                <li>We may change or end the rewards programme at any time. Rewards already credited to you will remain valid until their expiry.</li>
+            </ul>
+        </div>
 
         <div class="section" id="fees">
-            <h2>VI. Fees and Brokerage</h2>
-            <p>The user agrees to pay ShePays or the Third-Party any brokerage, commission, fees, service tax and other taxes and transaction charges as agreed upon and due from time to time for the services that the user receives either from, ShePays or the Third-Party.</p>
-	    <p>All fees, brokerage, and charges on ShePays platform are subject to change from time to time, subject to complying with rules prescribed by the Exchanges and SEBI, as ShePays discretion, with due notification to the user. Any fees or commission levied by the Third Party will be at the discretion of the Third Party. ShePays will not be liable for any fees or brokerage levied by the Third-Party. Each time there is any change with respect to fees, charges, and brokerage, ShePays would notify all users by an email and/or SMS to their registered email ID and contact number with all details, along with the date of such changes being effective.</p> 
-	</div>
+            <h2>💳 8. Fees and charges</h2>
+            <p>UPI payments on ShePays are free for you unless a fee is clearly shown before you confirm a transaction. Prices for SheProtects plans and SheShops gift cards are shown before payment and include applicable taxes such as GST. Your bank or Issuing Bank may charge you under its own terms. We will notify you in advance, by app notification, SMS or email, of any new fee or change to a fee.</p>
+        </div>
+
+        <div class="section" id="offers">
+            <h2>9. Offers</h2>
+            <p>We or our Partners may offer discounts, cashback or other promotions from time to time. Each offer is subject to its own terms, which are shown with the offer, and offers may vary from user to user. We may disqualify you from an offer, or reverse its benefit, if you do not meet its terms or in case of misuse, misrepresentation, fraud or suspicious activity.</p>
+        </div>
+
+        <div class="section" id="acceptable-use">
+            <h2>10. Acceptable use</h2>
+            <p>You agree not to use the ShePays Platform to:</p>
+            <ul>
+                <li>make or receive payments for any unlawful purpose, including money laundering, terrorist financing, gambling or fraud;</li>
+                <li>impersonate any person or use someone else's bank account, SIM or identity;</li>
+                <li>interfere with, reverse engineer, or try to gain unauthorised access to the ShePays Platform or its systems; or</li>
+                <li>violate any applicable law or these Terms.</li>
+            </ul>
+            <p>We may monitor transactions to prevent fraud and comply with law, and report suspicious activity to the authorities where required.</p>
+        </div>
+
+        <div class="section" id="termination">
+            <h2>11. Suspension and termination</h2>
+            <p>You may close your Account at any time by writing to <span class="highlight">cs@shepays.com</span>, as explained in our Privacy Policy. We may suspend or close your Account, or block a transaction, if we reasonably believe you have breached these Terms, if there is suspected fraud or unauthorised use, or if required by law, NPCI, RBI, YES Bank or another authority. Unless the law or an investigation prevents it, we will tell you the reason promptly and give you a chance to respond. After closure, we keep your records only as long as the law requires, as set out in our Privacy Policy.</p>
+        </div>
+
+        <div class="section" id="change-partner">
+            <h2>12. Change of partner</h2>
+            <p>If ShePays changes its PSP Bank or adds another PSP Bank, we will notify you in advance and ask for your consent before moving your UPI ID to the new bank. If any other Partner changes, we will notify you in advance and show you the new Partner's terms before you next use that service.</p>
+        </div>
+
+        <div class="section" id="third-party">
+            <h2>13. Third-party services and links</h2>
+            <p>Services provided by Partners are governed by their own terms and privacy policies, which we make available to you. Links to third-party websites or apps are provided for convenience. We are not responsible for their content or practices.</p>
+        </div>
+
+        <div class="section" id="ip">
+            <h2>14. Intellectual property</h2>
+            <p>The ShePays name, logo, app, website and their content are owned by ShePays or its licensors. You may use them only for your personal, non-commercial use of the Services. You must not copy, modify, distribute or create derivative works from them without our written consent.</p>
+        </div>
+
+        <div class="section" id="liability">
+            <h2>15. Disclaimers and limitation of liability</h2>
+            <p>We take reasonable care to keep the ShePays Platform secure and available, but we do not guarantee that it will be uninterrupted or error-free. The Services of our Partners are provided by them, and they are responsible for those Services.</p>
+            <p>To the extent permitted by law, ShePays is not liable for:</p>
+            <ul>
+                <li>losses caused by your sharing of your UPI PIN, OTP, device or credentials, or by your negligence or breach of these Terms;</li>
+                <li>delays or failures caused by your bank, NPCI, a Partner, or network or telecom outages outside our control; or</li>
+                <li>any indirect, incidental or consequential loss.</li>
+            </ul>
+            <p>Nothing in these Terms limits any liability that cannot be limited under applicable law, or your rights under the Consumer Protection Act, 2019.</p>
+        </div>
+
+        <div class="section" id="indemnity">
+            <h2>16. Indemnity</h2>
+            <p>You agree to indemnify ShePays, its directors and employees against losses, claims and costs (including reasonable legal fees) arising from your breach of these Terms, your violation of any law, or your misuse of the ShePays Platform.</p>
+        </div>
 
         <div class="section" id="force-majeure">
-            <h2>VII. Force Majeure</h2>
-            <p>ShePays shall not be liable if any transaction does not fructify or may not be completed or for any failure on the part of, ShePays to perform any of its obligations under these Terms or those applicable specifically to its services/facilities if performance is prevented, hindered or delayed by a Force Majeure event (defined below) and in such case its obligations shall be suspended for so long as the Force Majeure event continues.</p>
-	    <p>"Force Majeure Event" means any event due to any cause beyond the reasonable control of ShePays, including without limitations, unavailability of any communication systems, breach, or virus in the processes or payment or delivery mechanism, sabotage, fire, flood, explosion, acts of god, civil commotion, strikes or industrial action of any kind, riots, insurrection, war, acts of government, computer hacking, unauthorised access to computer data and storage devices, computer crashes, malfunctioning in the computer terminal or the systems getting affected by any malicious, destructive or corrupting code or program, mechanical or technical errors/failures or power shut down, faults or failures in telecommunication etc.</p>
-	</div>
+            <h2>17. Force majeure</h2>
+            <p>ShePays is not liable for any delay or failure to perform caused by events beyond its reasonable control, including natural disasters, epidemics, war, riots, government action, cyber attacks, power failures, or failures of telecom networks, banks or payment systems.</p>
+        </div>
+
+        <div class="section" id="communications">
+            <h2>18. Communications</h2>
+            <p>By registering, you agree that we may send you service messages about your Account, transactions, security and changes to these Terms by app notification, SMS, email or phone. These are part of the Services. We will send you promotional messages about our products or our Partners' offers only if you opt in, and you can opt out at any time in the app. We follow TRAI's rules on commercial communications. We are not responsible for messages that are not delivered because of incorrect contact details or network issues.</p>
+        </div>
 
         <div class="section" id="privacy">
-            <h2>VIII. Privacy</h2>
-            <p>In order to provide the services to you we collect some of your personal information. We have described our collection and use of personal information in our Privacy Policy. Please review the privacy policy. You must agree to the processing of your personal information as laid out in our Privacy Policy (as may be updated from time to time). You agree that we may disclose personal information provided to us, including the data entered into the Website, if required to by law or on government request or as specified in the Privacy Policy.</p>
-	</div>
-        
-	<div class="section" id="disclaimer">
-            <h2>IX. Disclaimer</h2>
-            <p>In the event where an existing Partner Bank or any of the affiliates (hereinafter called as Terminating Party) of ShePays discontinues or terminate the association with ShePays; the user will be given an option to transfer its accounts into the new Partner Bank or new affiliates. If the user chooses to transfer its accounts to new Partner Bank or new affiliates, then the terms and conditions of the new Partner Bank or new affiliates will be applicable to the user. If the user is not willing to transfer the account into the new Partner bank or new affiliates, then the Terminating Party will be responsible for maintaining the accounts and ShePays would have no control or authority over the accounts of the user. The terms and conditions of the Terminating Party would apply to such users.</p>
-	</div>
+            <h2>🔒 19. Privacy</h2>
+            <p>How we collect, use, share and protect your personal data is explained in our <a href="pp.html">Privacy Policy</a>, which forms part of these Terms.</p>
+        </div>
 
-	<div class="section" id="waiver">
-            <h2>X. Waiver</h2>
-            <p>Failure to enforce any rights conferred by these Terms or any law shall not be deemed to be a waiver of any such rights or operate so as to the exercise or enforcement thereof at any subsequent time.</p>
-	</div>
+        <div class="section" id="changes">
+            <h2>20. Changes to these Terms</h2>
+            <p>We may update these Terms to reflect changes in our Services, law or regulation. We will notify you of material changes in the app and by email or SMS before they take effect. If you continue to use the ShePays Platform after the changes take effect, you accept the updated Terms. If you do not agree, you may close your Account.</p>
+        </div>
 
-	<div class="section" id="dispute">
-            <h2>XI. Dispute Redressal</h2>
-	    <ul>            
-		<li>You can raise a complaint with respect to any dispute on the ShePays Platform. The complaint can be raised for both the types of transactions i.e. fund transfer and merchant transactions.</li> 
-		<li>You can raise a complaint with ShePays with respect to any grievances / complaints on our Platform. In case the complaint /grievance remains unresolved, the next level for escalation will be the Partner Bank, followed by the bank (where you maintain your account) and NPCI, in the same order. After exercising these options, you can approach the Banking Ombudsman and / or the Ombudsman for Digital Complaints, as the case may be.</li>
-		<li>You shall be kept communicated by ShePays by means of updating the status of your complaint on ShePays App or any other means such as Email, Telephone.</li>  
-	    </ul>
-	</div>
+        <div class="section" id="governing-law">
+            <h2>21. Governing law and jurisdiction</h2>
+            <p>These Terms are governed by the laws of India. Subject to the grievance redressal process in section 23, the courts at Gurugram, Haryana have jurisdiction over disputes arising under these Terms. This does not affect your right as a consumer to file a complaint before the Consumer Disputes Redressal Commission where you live or work, under the Consumer Protection Act, 2019.</p>
+        </div>
 
-	<div class="section" id="severability">
-            <h2>XII. Severability &amp; Agreement</h2>
-	       <ul>            
-		<li>If any provision of this Agreement is held to be unlawful, void, invalid or otherwise unenforceable, then that provision will be limited or eliminated from this Agreement to the minimum extent required, and the remaining provisions will remain valid and enforceable.</li>  
-		<li>Upon termination of this Agreement, any provision which, by its nature or express terms should survive, will survive such termination or expiration as applied to transfers and relationship prior to such termination or expiration.</li> 
-		<li>The heading references herein are for convenience purposes only and they do not constitute a part of these Terms and will not be deemed to limit or affect any of the provisions hereof.</li>  
-		<li>This Agreement is the entire agreement between you and ShePays relating to the subject matter hereof and this Agreement will not be modified except by a change to this Agreement made by ShePays in accordance with the terms of this Agreement.</li>
-	      </ul>
-         </div>
+        <div class="section" id="general">
+            <h2>22. General</h2>
+            <p>If any provision of these Terms is held invalid, the rest remain in force. Our failure to enforce a right is not a waiver of it. You may not transfer your rights under these Terms. We may assign them to a successor in a merger or reorganisation, with notice to you. Headings are for convenience only.</p>
+        </div>
 
-	<div class="section" id="intellectual-property">
-            <h2>XIII. Intellectual Property</h2>
-            <p>You acknowledge and agree that the Company, or our licensors, owns all legal right, title and interest in and to the Services, including any Intellectual Property Rights which subsist in the Services.</p>  
-	    <p>Unless you receive our express authorization in writing, you agree that in using the Services or accessing our Platform, you shall not use any trade mark, service mark, trade name, logo of any company or organization in a way that is likely or intended to cause confusion about the owner or authorized user of such marks, names or logos.</p>  
-	    <p>All material on the ShePays Platform, including images, illustrations, audio clips, and video clips, are protected by copyrights, trademarks, and other intellectual property rights of ShePays, ShePays entities or business partners. Material on Website is solely for your personal, non-commercial use. You must not copy, reproduce, republish, upload, post, transmit or distribute such material in any way, including by email or other electronic means and whether directly or indirectly and You must not assist any other person to do so. Without the prior written consent of the owner, modification of the materials, use of the materials on any other platform or networked computer environment or use of the materials for any purpose other than personal, non-commercial use is a violation of the copyrights, trademarks and other proprietary rights, and is prohibited.</p>  
-	</div>
+        <div class="section" id="grievance">
+            <h2>23. Grievance redressal</h2>
+            <p>You can raise a complaint about any Service:</p>
+            <ul>
+                <li>in the app, under Help (for UPI, select the transaction first);</li>
+                <li>by email to <span class="highlight">cs@shepays.com</span>; or</li>
+                <li>by phone on +91 86604 64102, Monday to Saturday, 9 am to 6 pm, except public holidays (complaints can be raised in the app at any time).</li>
+            </ul>
+            <p>We will acknowledge your complaint within 24 hours and aim to resolve it within 15 days. You can track its status in the app. If you are not satisfied with the resolution, write to our Grievance Officer:</p>
+            <div class="contact-block">
+                <p><b>Grievance Officer:</b> Ananya Reji, Compliance Head</p>
+                <p><b>Address:</b> ShePays Financial Services Private Limited, Sakshath, 8 KV Jairam Road, MCHS Layout, Jakkur, Bengaluru, Karnataka 560064</p>
+                <p><b>Email:</b> infosec@shepays.com (cs@shepays.com for personal data matters)</p>
+                <p><b>Phone:</b> +91 86604 64102</p>
+            </div>
+            <p>If your complaint is still unresolved, you may escalate it as follows:</p>
+            <div class="table-wrap">
+                <table class="data-table">
+                    <thead>
+                        <tr><th>Service</th><th>Further escalation</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>UPI</td><td>YES Bank, your bank and NPCI (see section 4.7), then the RBI Ombudsman at cms.rbi.org.in</td></tr>
+                        <tr><td>SheProtects</td><td>M-Swasth, then for insurance benefits the insurer named in your certificate of insurance, then IRDAI's Bima Bharosa portal or the Insurance Ombudsman</td></tr>
+                        <tr><td>SheShops and rewards</td><td>The National Consumer Helpline (1915 or consumerhelpline.gov.in) or the consumer commission</td></tr>
+                        <tr><td>Personal data</td><td>The Data Protection Board of India, after using our grievance process</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
 
-	<div class="section" id="governing-law">
-            <h2>XIV. Governing Law</h2>
-	       <ul>            
-		   <li>Any disputes arising from or in relation to the agreement or any documents they refer to, whether contractual or non-contractual, shall be governed by and construed in accordance with the Indian Law.</li>  
-		   <li>The courts/Tribunals/Authorities in India situated in Gurugram shall have exclusive jurisdiction over any claims or disputes arising from or in relation to these Terms and any documents they refer to.</li>  
-		</ul>
-	</div>
+        <div class="section" id="acceptance">
+            <h2>✅ 24. Acceptance</h2>
+            <p>By tapping "I agree" during registration, you confirm that:</p>
+            <ul>
+                <li>you have read and accept these Terms and the ShePays Privacy Policy;</li>
+                <li>you meet the eligibility conditions in section 3; and</li>
+                <li>you understand that Partner services (YES Bank for UPI, M-Swasth for SheProtects, Xoxoday for SheShops and Unloq for rewards) are also subject to those Partners' terms.</li>
+            </ul>
+            <p>Consent to promotional messages is asked for separately and is optional.</p>
+        </div>
 
-	<div class="section" id="indemnification">
-            <h2>XV. Indemnification</h2>
-		<p>You agree to indemnify the Company and/ its group entities and affiliates, its directors and employees from any losses, damages, penalties, claims, costs and demands (including reasonable attorney fees and legal costs) arising out of your breach or non-performance and/or non-observance of the duties and obligations, representations, warranties and covenants under the Terms or due to your acts or omissions. You further agree to hold the company and/or its group entities and affiliates harmless against any claims made by any third party due to, or arising out of, or in connection with, your use of the Platform, any misrepresentation with respect to the data or information provided by you, your violation of the Terms, or your violation of any rights of another, including any intellectual property rights. In no event shall the company and/ or its group entities and affiliates and their officers, partners, consultants, agents and employees, be liable to you or any third party for any special, incidental, indi		rect, consequential or punitive damages whatsoever, arising out of or in connection with your use of or access to the Platform or Content on the Platform. The limitations and exclusions in the Terms apply to the maximum extent permitted by applicable laws.</p>
-	</div>
-
-	<div class="section" id="warranty">
-            <h2>XVI. Warranties &amp; Liability</h2>
-		<p>You expressly understand and agree that, to the maximum extent permitted by applicable law, the ShePays Platform and other content are provided by the Company on an "as is" basis without warranty of any kind, express, implied, statutory or otherwise, including the implied warranties of title, non-infringement, merchantability or fitness for a particular purpose. Without limiting the foregoing, the Company makes no warranty that (i) the Platform will meet your requirements or your use of the Platform will be uninterrupted, timely, secure or error-free; (ii) the results that may be obtained from the use of the Platform will be effective, accurate or reliable; (iii) any errors or defects in the Platform will be corrected. No advice or information, whether oral or written, obtained by you from the company and/or our group entities or affiliates shall create any warranty not expressly stated in the Terms.</p>  
-		<p>The company will have no liability related to any user content arising under intellectual property rights, libel, privacy, publicity, obscenity or other laws. The Company also disclaims all liability with respect to the misuse, loss, modification or unavailability of any user Content. Further, the company will not be liable for any loss that you may incur as a consequence of unauthorized use of your Account or Account information in connection with the Platform or the Platform Services either with or without your knowledge.</p>
-	</div>
-
-	<div class="section" id="service-provider">
-            <h2>XVII. Service Provider Agreement</h2>
-		<p>This is to certify that Shepays Financial Services Pvt. Ltd. is responsible for the security of sensitive information and PII Data.</p>
-	</div>
-
-	<div class="section" id="communication">
-            <h2>XVIII. Communication Policy</h2>
-		<p>By accepting our Terms and Conditions, you consent to our communication methods (emails, SMS, push notifications, etc.). Despite our efforts, communication disruptions due to factors beyond our control may occur (like phone being off, inaccurate details, or network issues). You understand ShePays isn't liable for non-delivery of alerts or losses due to communication issues.</p> 
-		<p>You're responsible for updating your contact details. You authorize us and potential third-party service providers for ShePays-related communication. Registering implies consent for receiving promotional messages on your registered email/phone about our company's products, services, and offerings, along with those from our vendors, partners, or associates.</p>
-		<p>I, hereby provide my explicit consent and acknowledgment to the terms and conditions outlined by ShePays Financial Services Limited -</p>
-	</div>
-
-	<div class="section" id="acceptance">
-            <h2>✅ Acceptance and Changes to terms</h2>
-		<p>I acknowledge that my access and use of the ShePays Platform are contingent upon my acceptance of the terms and conditions. I understand that ShePays reserves the right to modify these terms, and my continued use constitutes my acceptance of any changes.</p> 
-		<p><b>User Eligibility:</b>
-		<br>I confirm that I am a resident of India, at least 18 years old, and legally capable of entering contracts. I understand that I am solely responsible for any account use, even if individuals under 18 access it.</p>
-		<p><b>Services and Definitions:</b>    
-		<br>I understand that ShePays provides various financial services, and I have familiarized myself with the definitions provided in the agreement for terms such as NBFC, UPI, KYC, etc.</p>  
-		<p><b>Specific Service Terms:</b>    
-		<br>I acknowledge that each service offered by ShePays (UPI, <!-- Hide for now: Bill Payments, Digital Gold, -->Insurance, Vouchers,<!-- Hide for now: Loans, --> etc.) has specific terms detailed in the agreement. I agree to be bound by both overarching terms and specific service terms.</p>
-		<p><b>Communication and Privacy Policy:</b>    
-		<br>I consent to receiving communication from ShePays through emails, SMS, and other means. I understand that I am responsible for updating my contact details. I acknowledge that ShePays is not liable for communication disruptions.</p>  
-		<p>I hereby acknowledge that I have read and understood all the above terms &amp; conditions as well as the privacy policy.</p>
-	</div>
 
         <div class="footer">
             <p>© <span id="current-year"></span> ShePays Financial Services Limited. All rights reserved.</p>
